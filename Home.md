@@ -2,7 +2,7 @@
 
 **github accounts:**
 
-~ lorenzo ~
+LorenzoGodi
 
 MartinaVin
 
