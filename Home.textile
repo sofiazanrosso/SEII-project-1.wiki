@@ -3,21 +3,15 @@
 **github accounts:**
 
 LorenzoGodi
-
 MartinaVin
-
 leonardo-xompero
-
 sofiazanrosso
 
 **students list:**
 
 Godi Lorenzo, 201523, lorenzo.godi@studenti.unitn.it
-
 Vincoli Martina, 201549, martina.vincoli@studenti.unitn.it
-
 Xompero Leonardo, 201645, leonardo.xompero@studenti.unitn.it
-
 Zanrosso Sofia, 201601, sofia.zanrosso@studenti.unitn.it
 
 
@@ -25,3 +19,11 @@ Zanrosso Sofia, 201601, sofia.zanrosso@studenti.unitn.it
 https://docs.google.com/spreadsheets/d/1G0BlDhaz5KO1hbMYS_E1h0F49Ziom7jyBJAD9vJ3K0M/edit?usp=sharing
 
 **Definition of "Done":**
+- code is adequately commented
+- code is reviewed/tested by another member of the team
+- main functions are reviewed by all members of the team
+- documentation is written and reviewed
+- code is committed and merged into the distributed version control system
+
+**Slack:**
+https://join.slack.com/t/group1-flm7275/shared_invite/zt-j21mv7xs-jOJY9uxbMK3hi_fsdVkvQw
