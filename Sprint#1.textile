@@ -7,3 +7,10 @@ Sprint#1
 fine della creazione dello sprint backlog
 inizio dell'elaborazione della api per le user stories di view announcements e add announcements
 "link del lavoro":https://docs.google.com/document/d/1A9EmKpBQdl1dh_a5dmhf5kskuFmHp7ml3wkHcSkqivg/edit?usp=sharing
+
+09/11/20
+daily scrum:
+
+
+10/11/20
+daily scrum:
