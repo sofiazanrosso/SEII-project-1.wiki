@@ -1,16 +1,35 @@
 Sprint#1
 
-06/11/20
+**06/11/20**
 inizio della compilazione dello sprint backlog, creazione della project board, creazione della wiki
 
-08/11/20
+**08/11/20**
 fine della creazione dello sprint backlog
 inizio dell'elaborazione della api per le user stories di view announcements e add announcements
 "link del lavoro":https://docs.google.com/document/d/1A9EmKpBQdl1dh_a5dmhf5kskuFmHp7ml3wkHcSkqivg/edit?usp=sharing
 
-09/11/20
-daily scrum:
+**09/11/20**
+**daily scrum:**
+Lorezo Godi:
+   1. Studiato il discorso delle API per sapere come funzionano, pensato che si potrebbe fare il DB con MongoDB (anche con valori randomici).
+   2. Documentazione delle API.
+   3. Mancanza di informazioni.
+
+Martina Vincoli:
+   1. Iniziato a guardare dei tutorial su RESTful API, come funziona Apiary.
+   2. Informarmi ancora e cercare di fare le API della board e dei fliers.
+   3. Poche informazioni nel materiale quindi ho dovuto cercare altrove.
+
+Leonardo Xompero:
+   1. Documentazione di alcune API e ho guardato come farle.
+   2. Implementazione delle API.
+   3. Poco tempo.
+
+Sofia Zanrosso:
+   1. Informata sull'utilizzo di Apiary, iniziato a guardare dei tutorial su RESTful API, provato a documentare alcune API, stesura del burndown chart.
+   2. Informarmi e cercare di fare altre API.
+   3. La mancanza di materiale su cui basarmi.
 
 
-10/11/20
-daily scrum:
+**10/11/20**
+**daily scrum:**
