@@ -33,3 +33,25 @@ Sofia Zanrosso:
 
 **10/11/20**
 **daily scrum:**
+Lorenzo Godi:
+   1. Non ho lavorato del progetto ma ho guardato i tutorial per 2/2 e mezza.
+   2. Vado avanti con i tutorial e con il progetto.
+   3. Imparare cose nuove.
+
+Martina Vincoli:
+   1. Un paio d'ore per le API e ho guardato dei tutorial con esempi.
+   2. Vado avanti con Apiary, vado avanti con i tutorial così di riuscire a capire come far funzionare il progetto.
+   3. Difficoltà nel fare cose nuove.
+
+Leonardo Xompero:
+   1. Ho creato la cartella del project API, un po' di documentazione.
+   2. Continuo con l'implementazione della documentazione.
+   3. Non capire che cosa dovevo fare.
+
+Sofia Zanrosso:
+   1. Un paio d'ore per la descrizione delle API e ho guardato dei tutorial con esempi.
+   2. Vado avanti con i tutorial e la descrizione delle API.
+   3. Il tempo e non capire cosa fare.
+
+**11/11/20**
+**daily scrum:**
