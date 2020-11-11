@@ -55,3 +55,22 @@ Sofia Zanrosso:
 
 **11/11/20**
 **daily scrum:**
+Lorenzo Godi:
+   1. tutorial 3 ore abbondanti
+   2. vedrò in base allo sprint backlog
+   3. nessuna difficoltà particolare
+
+Martina Vincoli:
+   1. tutorial per 1ora e mezza
+   2. vado avanti con i tutorial
+   3. problemi di salute e MongoDB (nei tutorial)
+
+Leonardo Xompero:
+   1. due ore di tutorial e un'ora nell'implementazione
+   2. 
+   3. 
+
+Sofia Zanrosso:
+   1. 
+   2. 
+   3. 
