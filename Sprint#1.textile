@@ -67,10 +67,10 @@ Martina Vincoli:
 
 Leonardo Xompero:
    1. due ore di tutorial e un'ora nell'implementazione
-   2. 
-   3. 
+   2. vado avanti con l'implementazione e tutorial di MongoDB
+   3. nessun problema
 
 Sofia Zanrosso:
-   1. 
-   2. 
-   3. 
+   1. due ore di tutorial
+   2. vado avanti con i tutorial e provo a fare l'implementazione
+   3. difficoltà con MongoDB (tutorial) e mancanza di tempo
