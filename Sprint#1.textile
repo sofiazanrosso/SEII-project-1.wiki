@@ -78,9 +78,9 @@ Sofia Zanrosso:
 **12/11/20**
 **daily scrum:**
 Lorenzo Godi:
-   1. 
+   1. 2 ore di Tutorial.
    2. 
-   3. 
+   3. Problemi con MongoDB.
 
 Martina Vincoli:
    1. Lavorato un'ora su MongoDB.
