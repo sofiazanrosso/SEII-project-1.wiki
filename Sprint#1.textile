@@ -56,21 +56,43 @@ Sofia Zanrosso:
 **11/11/20**
 **daily scrum:**
 Lorenzo Godi:
-   1. tutorial 3 ore abbondanti
-   2. vedrò in base allo sprint backlog
-   3. nessuna difficoltà particolare
+   1. Tutorial 3 ore abbondanti.
+   2. Vedrò in base allo sprint backlog.
+   3. Nessuna difficoltà particolare.
 
 Martina Vincoli:
-   1. tutorial per 1ora e mezza
-   2. vado avanti con i tutorial
-   3. problemi di salute e MongoDB (nei tutorial)
+   1. Tutorial per 1ora e mezza.
+   2. Vado avanti con i tutorial.
+   3. Problemi di salute e MongoDB (nei tutorial).
 
 Leonardo Xompero:
-   1. due ore di tutorial e un'ora nell'implementazione
-   2. vado avanti con l'implementazione e tutorial di MongoDB
-   3. nessun problema
+   1. Due ore di tutorial e un'ora nell'implementazione.
+   2. Vado avanti con l'implementazione e tutorial di MongoDB.
+   3. Nessun problema.
 
 Sofia Zanrosso:
-   1. due ore di tutorial
-   2. vado avanti con i tutorial e provo a fare l'implementazione
-   3. difficoltà con MongoDB (tutorial) e mancanza di tempo
+   1. Due ore di tutorial.
+   2. Vado avanti con i tutorial e provo a fare l'implementazione.
+   3. Difficoltà con MongoDB (tutorial) e mancanza di tempo.
+
+**12/11/20**
+**daily scrum:**
+Lorenzo Godi:
+   1. 
+   2. 
+   3. 
+
+Martina Vincoli:
+   1. Lavorato un'ora su MongoDB.
+   2. Provare ad andare avanti coi tutorial e impostare il progetto come nel tutorial.
+   3. Nel tutorial tutte le istruzioni sono deprecate.
+
+Leonardo Xompero:
+   1. 5 ore di tutorial per capire come impostare il progetto.
+   2. Implementazioni.
+   3. Non capivo come funzionassero le cose.
+
+Sofia Zanrosso:
+   1. Tutorial su MongoDB, lettura del codice già scritto (1 ora).
+   2. Implementazione.
+   3. Il tempo a disposizione e problemi con i tutorial di MongoDB.
