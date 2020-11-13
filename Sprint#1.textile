@@ -96,3 +96,25 @@ Sofia Zanrosso:
    1. Tutorial su MongoDB, lettura del codice già scritto (1 ora).
    2. Implementazione.
    3. Il tempo a disposizione e problemi con i tutorial di MongoDB.
+
+**13/11/20**
+**daily scrum:**
+Lorenzo Godi:
+   1. Tutorial.
+   2. Tutorial, lavorare sul progetto (forse).
+   3. Problemi con il pc.
+
+Martina Vincoli:
+   1. Ore di lavoro di gruppo (2 ore e mezza).
+   2. Tutorial e implementazione delle categories (con Sofia).
+   3. Non ci sono stati particolari problemi.
+
+Leonardo Xompero:
+   1. 3 ore di implementazione.
+   2. Tutorial e implementazione.
+   3. Nessuna.
+
+Sofia Zanrosso:
+   1. Ore di lavoro di gruppo (2 ore e mezza).
+   2. Tutorial e implementazione delle categories (con Martina).
+   3. Tempo a disposizione.
