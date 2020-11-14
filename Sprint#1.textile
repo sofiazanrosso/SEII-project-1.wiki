@@ -118,3 +118,25 @@ Sofia Zanrosso:
    1. Ore di lavoro di gruppo (2 ore e mezza).
    2. Tutorial e implementazione delle categories (con Martina).
    3. Tempo a disposizione.
+
+**14/11/20**
+**daily scrum:**
+Lorenzo Godi:
+   1. 
+   2. 
+   3. 
+
+Martina Vincoli:
+   1. Ieri ho lavorato 2 con sofia e 2 la sera (tutorial).
+   2. Oggi vado un po' avanti con il progetto se riesco e stasera altri tutorial.
+   3. Dovevo capire delle robe per come gestire i dati del database tipo.
+
+Leonardo Xompero:
+   1. 
+   2. 
+   3. 
+
+Sofia Zanrosso:
+   1. 2 ore con Martina nell'implementazione del metodo GET di categories.
+   2. Implementazione GET/id di categories e board.
+   3. Difficoltà nella GET/id di categories.
