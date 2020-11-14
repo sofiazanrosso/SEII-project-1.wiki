@@ -10,25 +10,25 @@ inizio dell'elaborazione della api per le user stories di view announcements e a
 
 **09/11/20**
 **daily scrum:**
-bq. Lorezo Godi:
-bq.    1. Studiato il discorso delle API per sapere come funzionano, pensato che si potrebbe fare il DB con MongoDB (anche con valori randomici).
-bq.    2. Documentazione delle API.
-bq.    3. Mancanza di informazioni.
+Lorezo Godi:
+#     Studiato il discorso delle API per sapere come funzionano, pensato che si potrebbe fare il DB con MongoDB (anche con valori randomici).
+#     Documentazione delle API.
+#     Mancanza di informazioni.
 
-bq. Martina Vincoli:
-bq.    1. Iniziato a guardare dei tutorial su RESTful API, come funziona Apiary.
-bq.    2. Informarmi ancora e cercare di fare le API della board e dei fliers.
-bq.    3. Poche informazioni nel materiale quindi ho dovuto cercare altrove.
+Martina Vincoli:
+# Iniziato a guardare dei tutorial su RESTful API, come funziona Apiary.
+# Informarmi ancora e cercare di fare le API della board e dei fliers.
+# Poche informazioni nel materiale quindi ho dovuto cercare altrove.
 
-bq. Leonardo Xompero:
-bq.    1. Documentazione di alcune API e ho guardato come farle.
-bq.    2. Implementazione delle API.
-bq.    3. Poco tempo.
+Leonardo Xompero:
+# Documentazione di alcune API e ho guardato come farle.
+# Implementazione delle API.
+# Poco tempo.
 
-bq. Sofia Zanrosso:
-bq.    1. Informata sull'utilizzo di Apiary, iniziato a guardare dei tutorial su RESTful API, provato a documentare alcune API, stesura del burndown chart.
-bq.    2. Informarmi e cercare di fare altre API.
-bq.    3. La mancanza di materiale su cui basarmi.
+Sofia Zanrosso:
+   1. Informata sull'utilizzo di Apiary, iniziato a guardare dei tutorial su RESTful API, provato a documentare alcune API, stesura del burndown chart.
+   2. Informarmi e cercare di fare altre API.
+   3. La mancanza di materiale su cui basarmi.
 
 
 **10/11/20**
