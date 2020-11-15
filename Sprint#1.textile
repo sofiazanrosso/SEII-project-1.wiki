@@ -141,7 +141,7 @@ Sofia Zanrosso:
 # Implementazione GET/id di categories e board.
 # Difficoltà nella GET/id di categories.
 
-
+![burndown_14_11](https://user-images.githubusercontent.com/64736469/99180511-0cfc4800-2727-11eb-97c5-88108f0f1288.PNG)
 
 **15/11/20**
 **daily scrum:**
