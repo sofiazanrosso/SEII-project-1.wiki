@@ -26,117 +26,133 @@ Leonardo Xompero:
 # Poco tempo.
 
 Sofia Zanrosso:
-   1. Informata sull'utilizzo di Apiary, iniziato a guardare dei tutorial su RESTful API, provato a documentare alcune API, stesura del burndown chart.
-   2. Informarmi e cercare di fare altre API.
-   3. La mancanza di materiale su cui basarmi.
+# Informata sull'utilizzo di Apiary, iniziato a guardare dei tutorial su RESTful API, provato a documentare alcune API, stesura del burndown chart.
+# Informarmi e cercare di fare altre API.
+# La mancanza di materiale su cui basarmi.
 
 
 **10/11/20**
 **daily scrum:**
 Lorenzo Godi:
-   1. Non ho lavorato del progetto ma ho guardato i tutorial per 2/2 e mezza.
-   2. Vado avanti con i tutorial e con il progetto.
-   3. Imparare cose nuove.
+# Non ho lavorato del progetto ma ho guardato i tutorial per 2/2 e mezza.
+# Vado avanti con i tutorial e con il progetto.
+# Imparare cose nuove.
 
 Martina Vincoli:
-   1. Un paio d'ore per le API e ho guardato dei tutorial con esempi.
-   2. Vado avanti con Apiary, vado avanti con i tutorial così di riuscire a capire come far funzionare il progetto.
-   3. Difficoltà nel fare cose nuove.
+# Un paio d'ore per le API e ho guardato dei tutorial con esempi.
+# Vado avanti con Apiary, vado avanti con i tutorial così di riuscire a capire come far funzionare il progetto.
+# Difficoltà nel fare cose nuove.
 
 Leonardo Xompero:
-   1. Ho creato la cartella del project API, un po' di documentazione.
-   2. Continuo con l'implementazione della documentazione.
-   3. Non capire che cosa dovevo fare.
+# Ho creato la cartella del project API, un po' di documentazione.
+# Continuo con l'implementazione della documentazione.
+# Non capire che cosa dovevo fare.
 
 Sofia Zanrosso:
-   1. Un paio d'ore per la descrizione delle API e ho guardato dei tutorial con esempi.
-   2. Vado avanti con i tutorial e la descrizione delle API.
-   3. Il tempo e non capire cosa fare.
+# Un paio d'ore per la descrizione delle API e ho guardato dei tutorial con esempi.
+# Vado avanti con i tutorial e la descrizione delle API.
+# Il tempo e non capire cosa fare.
 
 **11/11/20**
 **daily scrum:**
 Lorenzo Godi:
-   1. Tutorial 3 ore abbondanti.
-   2. Vedrò in base allo sprint backlog.
-   3. Nessuna difficoltà particolare.
+# Tutorial 3 ore abbondanti.
+# Vedrò in base allo sprint backlog.
+# Nessuna difficoltà particolare.
 
 Martina Vincoli:
-   1. Tutorial per 1ora e mezza.
-   2. Vado avanti con i tutorial.
-   3. Problemi di salute e MongoDB (nei tutorial).
+# Tutorial per 1 ora e mezza.
+# Vado avanti con i tutorial.
+# Problemi di salute e MongoDB (nei tutorial).
 
 Leonardo Xompero:
-   1. Due ore di tutorial e un'ora nell'implementazione.
-   2. Vado avanti con l'implementazione e tutorial di MongoDB.
-   3. Nessun problema.
+# Due ore di tutorial e un'ora nell'implementazione.
+# Vado avanti con l'implementazione e tutorial di MongoDB.
+# Nessun problema.
 
 Sofia Zanrosso:
-   1. Due ore di tutorial.
-   2. Vado avanti con i tutorial e provo a fare l'implementazione.
-   3. Difficoltà con MongoDB (tutorial) e mancanza di tempo.
+# Due ore di tutorial.
+# Vado avanti con i tutorial e provo a fare l'implementazione.
+# Difficoltà con MongoDB (tutorial) e mancanza di tempo.
 
 **12/11/20**
 **daily scrum:**
 Lorenzo Godi:
-   1. 2 ore di Tutorial.
-   2. 
-   3. Problemi con MongoDB.
+# 2 ore di Tutorial.
+#     
+# Problemi con MongoDB.
 
 Martina Vincoli:
-   1. Lavorato un'ora su MongoDB.
-   2. Provare ad andare avanti coi tutorial e impostare il progetto come nel tutorial.
-   3. Nel tutorial tutte le istruzioni sono deprecate.
+# Lavorato un'ora su MongoDB.
+# Provare ad andare avanti coi tutorial e impostare il progetto come nel tutorial.
+# Nel tutorial tutte le istruzioni sono deprecate.
 
 Leonardo Xompero:
-   1. 5 ore di tutorial per capire come impostare il progetto.
-   2. Implementazioni.
-   3. Non capivo come funzionassero le cose.
+# 5 ore di tutorial per capire come impostare il progetto.
+# Implementazioni.
+# Non capivo come funzionassero le cose.
 
 Sofia Zanrosso:
-   1. Tutorial su MongoDB, lettura del codice già scritto (1 ora).
-   2. Implementazione.
-   3. Il tempo a disposizione e problemi con i tutorial di MongoDB.
+# Tutorial su MongoDB, lettura del codice già scritto (1 ora).
+# Implementazione.
+# Il tempo a disposizione e problemi con i tutorial di MongoDB.
 
 **13/11/20**
 **daily scrum:**
 Lorenzo Godi:
-   1. Tutorial.
-   2. Tutorial, lavorare sul progetto (forse).
-   3. Problemi con il pc.
+# Tutorial.
+# Tutorial, lavorare sul progetto (forse).
+# Problemi con il pc.
 
 Martina Vincoli:
-   1. Ore di lavoro di gruppo (2 ore e mezza).
-   2. Tutorial e implementazione delle categories (con Sofia).
-   3. Non ci sono stati particolari problemi.
+# Ore di lavoro di gruppo (2 ore e mezza).
+# Tutorial e implementazione delle categories (con Sofia).
+# Non ci sono stati particolari problemi.
 
 Leonardo Xompero:
-   1. 3 ore di implementazione.
-   2. Tutorial e implementazione.
-   3. Nessuna.
+# 3 ore di implementazione.
+# Tutorial e implementazione.
+# Nessuna.
 
 Sofia Zanrosso:
-   1. Ore di lavoro di gruppo (2 ore e mezza).
-   2. Tutorial e implementazione delle categories (con Martina).
-   3. Tempo a disposizione.
+# Ore di lavoro di gruppo (2 ore e mezza).
+# Tutorial e implementazione delle categories (con Martina).
+# Tempo a disposizione.
 
 **14/11/20**
 **daily scrum:**
 Lorenzo Godi:
-   1. 
-   2. 
-   3. 
+# 1-2 ore di tutorial.
+# Non so bene cosa fare.
+# Problemi con il pc. 
 
 Martina Vincoli:
-   1. Ieri ho lavorato 2 con sofia e 2 la sera (tutorial).
-   2. Oggi vado un po' avanti con il progetto se riesco e stasera altri tutorial.
-   3. Dovevo capire delle robe per come gestire i dati del database tipo.
+# Ieri ho lavorato 2 con sofia e 2 la sera (tutorial).
+# Oggi vado un po' avanti con il progetto se riesco e stasera altri tutorial.
+# Dovevo capire delle robe per come gestire i dati del database tipo.
 
 Leonardo Xompero:
-   1. 
-   2. 
-   3. 
+# Ieri ho fatto un'ora di tutorial e ho guardato alcuni esempi per 1 ora.
+# Oggi finisco i tutorial e aggiungo un paio di funzioni.
+# Non riuscivo a capire come aggiornare i file nel branch.
 
 Sofia Zanrosso:
-   1. 2 ore con Martina nell'implementazione del metodo GET di categories.
-   2. Implementazione GET/id di categories e board.
-   3. Difficoltà nella GET/id di categories.
+# 2 ore con Martina nell'implementazione del metodo GET di categories.
+# Implementazione GET/id di categories e board.
+# Difficoltà nella GET/id di categories.
+
+**15/11/20**
+**daily scrum:**
+Lorenzo Godi:
+
+
+Martina Vincoli:
+
+
+Leonardo Xompero:
+
+
+Sofia Zanrosso:
+# 2 ore con Martina nell'implementazione del metodo POST e GET/id di categories.
+# Tutorial per problemi con GET/id.
+# Difficoltà nella GET/id di categories.
