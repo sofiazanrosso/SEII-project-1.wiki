@@ -141,6 +141,8 @@ Sofia Zanrosso:
 # Implementazione GET/id di categories e board.
 # Difficoltà nella GET/id di categories.
 
+
+
 **15/11/20**
 **daily scrum:**
 Lorenzo Godi:
