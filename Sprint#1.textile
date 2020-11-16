@@ -160,9 +160,9 @@ Martina Vincoli:
 # Difficoltà con GET/id di categories.
 
 Leonardo Xompero:
-#   
-#   
-#   
+# Finito i tutorial ed aggiunto il CORS al codice (2 ore).
+# Qualcosa di Frontend.
+# Nessun problema.
 
 Sofia Zanrosso:
 # 2 ore con Martina nell'implementazione del metodo POST e GET/id di categories.
@@ -187,9 +187,9 @@ Martina Vincoli:
 # Mancanza di tempo e studio per altri corsi.
 
 Leonardo Xompero:
-#   
-#   
-#   
+# Ho implementato il Frontend per la versione degli annunci (sia grafica che collegamento con le api) quindi 3 ore circa
+# Oggi andrò avanti nell'implementazione di altre parti di Frontend.
+# Qualche problema nella connessione delle api.
 
 Sofia Zanrosso:
 # 1 ora di tutorial.
