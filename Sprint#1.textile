@@ -146,7 +146,9 @@ Sofia Zanrosso:
 **15/11/20**
 **daily scrum:**
 Lorenzo Godi:
-
+# Non sono riuscito a lavorare al progetto.
+# Lavorare sul progetto.
+#   
 
 Martina Vincoli:
 # 2 ore con Sofia nell'implementazione del metodo POST e GET/id di categories
@@ -154,7 +156,9 @@ Martina Vincoli:
 # Difficoltà con GET/id di categories.
 
 Leonardo Xompero:
-
+#   
+#   
+#   
 
 Sofia Zanrosso:
 # 2 ore con Martina nell'implementazione del metodo POST e GET/id di categories.
@@ -164,15 +168,21 @@ Sofia Zanrosso:
 **16/11/20**
 **daily scrum:**
 Lorenzo Godi:
-
+# Non sono riuscito a lavorare al progetto.  
+# Lavorare sul progetto.
+# Mancanza di tempo.
 
 Martina Vincoli:
-
+# 1 ora di tutorial.
+# Tutorial e lavoro sul progetto (GET/id) e board con Sofia.
+# Mancanza di tempo e studio per altri corsi.
 
 Leonardo Xompero:
-
+#   
+#   
+#   
 
 Sofia Zanrosso:
 # 1 ora di tutorial.
-# Tutorial e lavoro sul progetto (GET/id) e board.
+# Tutorial e lavoro sul progetto (GET/id) e board con Martina.
 # Mancanza di tempo.
