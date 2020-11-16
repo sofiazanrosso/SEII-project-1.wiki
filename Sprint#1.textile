@@ -149,7 +149,9 @@ Lorenzo Godi:
 
 
 Martina Vincoli:
-
+# 2 ore con Sofia nell'implementazione del metodo POST e GET/id di categories
+# Tutorial e progetto.
+# Difficoltà con GET/id di categories.
 
 Leonardo Xompero:
 
@@ -158,3 +160,19 @@ Sofia Zanrosso:
 # 2 ore con Martina nell'implementazione del metodo POST e GET/id di categories.
 # Tutorial per problemi con GET/id.
 # Difficoltà nella GET/id di categories.
+
+**16/11/20**
+**daily scrum:**
+Lorenzo Godi:
+
+
+Martina Vincoli:
+
+
+Leonardo Xompero:
+
+
+Sofia Zanrosso:
+# 1 ora di tutorial.
+# Tutorial e lavoro sul progetto (GET/id) e board.
+# Mancanza di tempo.
