@@ -1,4 +1,4 @@
-Sprint#1
+**Sprint#1**
 
 **06/11/20**
 inizio della compilazione dello sprint backlog, creazione della project board, creazione della wiki
@@ -7,6 +7,10 @@ inizio della compilazione dello sprint backlog, creazione della project board, c
 fine della creazione dello sprint backlog
 inizio dell'elaborazione della api per le user stories di view announcements e add announcements
 "link del lavoro":https://docs.google.com/document/d/1A9EmKpBQdl1dh_a5dmhf5kskuFmHp7ml3wkHcSkqivg/edit?usp=sharing
+
+***
+
+**WEEK 1:**
 
 **09/11/20**
 **daily scrum:**
@@ -164,6 +168,11 @@ Sofia Zanrosso:
 # 2 ore con Martina nell'implementazione del metodo POST e GET/id di categories.
 # Tutorial per problemi con GET/id.
 # Difficoltà nella GET/id di categories.
+
+
+***
+
+**WEEK 2:**
 
 **16/11/20**
 **daily scrum:**
