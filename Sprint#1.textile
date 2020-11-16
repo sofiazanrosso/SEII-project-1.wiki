@@ -169,6 +169,16 @@ Sofia Zanrosso:
 
 !https://github.com/sofiazanrosso/SEII-project-1/blob/categories/immagine_2020-11-16_084950.png?raw=true(burndown chart week 1)!
 
+**Sprint Review**
+Nella stesura dello sprint backlog avevamo deciso di non includere delle ore per l'implementazione del database, dato che pensavamo di progettarlo nel secondo sprint. Durante i giorni dello sprint ci siamo però ritrovati a doverlo progettare per esigenze implementative, quindi abbiamo corretto la tabella e aggiunto delle ore di lavoro.
+Per quanto riguarda il resto, abbiamo deciso di mantenere le ore prestabilite.
+
+Ore aggiornate di lavoro totale: 115
+
+**Sprint Retrospective**
+Questa prima settimana di sprint è stata particolarmente complessa in quanto non avevamo le idee chiare su come struttare il lavoro e su come effettivamente mettere in pratica le nozioni apprese a lezione. Ci siamo quindi presi del tempo per studiare anche da fonti esterne (documentazione e tutorial online), e ritrovandoci quindi obbligati a dedicare meno tempo all'effettiva implementazione.
+Alla fine della settimana abbiamo le idee più chiare e siamo dunque riusciti a fare la prima parte del lavoro, come prestabilito dallo sprint backlog progettato.
+
 ***
 
 **WEEK 2:**
