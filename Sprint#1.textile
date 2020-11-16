@@ -145,8 +145,6 @@ Sofia Zanrosso:
 # Implementazione GET/id di categories e board.
 # Difficoltà nella GET/id di categories.
 
-!https://github.com/sofiazanrosso/SEII-project-1/blob/categories/burndown_14_11.PNG?raw=true!
-
 **15/11/20**
 **daily scrum:**
 Lorenzo Godi:
@@ -169,6 +167,7 @@ Sofia Zanrosso:
 # Tutorial per problemi con GET/id.
 # Difficoltà nella GET/id di categories.
 
+!https://github.com/sofiazanrosso/SEII-project-1/blob/categories/immagine_2020-11-16_084950.png?raw=true(burndown chart week 1)!
 
 ***
 
