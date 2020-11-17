@@ -176,7 +176,7 @@ Per quanto riguarda il resto, abbiamo deciso di mantenere le ore prestabilite.
 Ore aggiornate di lavoro totale: 115
 
 **Sprint Retrospective**
-Questa prima settimana di sprint è stata particolarmente complessa in quanto non avevamo le idee chiare su come struttare il lavoro e su come effettivamente mettere in pratica le nozioni apprese a lezione. Ci siamo quindi presi del tempo per studiare anche da fonti esterne (documentazione e tutorial online), e ritrovandoci quindi obbligati a dedicare meno tempo all'effettiva implementazione.
+Questa prima settimana di sprint è stata particolarmente complessa in quanto non avevamo le idee chiare su come strutturare il lavoro e su come effettivamente mettere in pratica le nozioni apprese a lezione. Ci siamo quindi presi del tempo per studiare anche da fonti esterne (documentazione e tutorial online), e ritrovandoci quindi obbligati a dedicare meno tempo all'effettiva implementazione.
 Alla fine della settimana abbiamo le idee più chiare e siamo dunque riusciti a fare la prima parte del lavoro, come prestabilito dallo sprint backlog progettato.
 
 ***
@@ -204,3 +204,25 @@ Sofia Zanrosso:
 # 1 ora di tutorial.
 # Tutorial e lavoro sul progetto (GET/id) e board con Martina.
 # Mancanza di tempo.
+
+**17/11/20**
+**daily scrum:**
+Lorenzo Godi:
+# Non ho lavorato sul progetto.
+# Tutorial.
+# Nessuna difficoltà.
+
+Martina Vincoli:
+#   
+#   
+#   
+
+Leonardo Xompero:
+# 3 ore ma modifiche annullate per problemi di conflitti.
+# Organizzazione sul lavoro.
+# Problemi con la POST di un metodo.
+
+Sofia Zanrosso:
+# 2 ore di lavoro con Martina per lo Sprint Review e la Sprint Retrospective della week 1 e risoluzione di conflitti di merge nel progetto.
+# Implementazione del metodo REST: board e categories.
+# Problemi di conflitti.
