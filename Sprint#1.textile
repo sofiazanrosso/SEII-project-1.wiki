@@ -2,17 +2,45 @@
 
 ***
 
-**Sprint review week 1:**
+Goal Sprint#1: [descrizione del goal dello sprint#1]
 
-**Sprint review week 2:**
+***
+
+Sprint planning: "sprint backlog":https://docs.google.com/spreadsheets/d/1G0BlDhaz5KO1hbMYS_E1h0F49Ziom7jyBJAD9vJ3K0M/edit?usp=sharing
+
+***
+
+Team working: [descrizione di come abbiamo lavorato in gruppo]
+
+***
+
+**Riassunto dei daily scrum:**
+
+Sprint review week 1:
+Questa prima settimana di sprint è stata particolarmente complessa in quanto non avevamo le idee chiare su come strutturare il lavoro e su come effettivamente mettere in pratica le nozioni apprese a lezione. Ci siamo quindi presi del tempo per studiare anche da fonti esterne (documentazione e tutorial online), e ritrovandoci quindi obbligati a dedicare meno tempo all'effettiva implementazione.
+Alla fine della settimana abbiamo le idee più chiare e siamo dunque riusciti a fare la prima parte del lavoro, come prestabilito dallo sprint backlog progettato.
+
+Sprint review week 2:
+[review 2]
+
+**Burndown chart finale:**
+[grafico finale]
+
+***
+
+**Sprint demo (24 nov):**
+[link a Heroku e how to demo]
+
+***
+
+**Sprint Retrospective (25 nov):**
+[commenti di fine sprint]
 
 
 ***
 
-**Sprint Retrospective**
-
-
 ***
+**RACCOLTA DI TUTTI I DAILY SCRUM:**
 
 **06/11/20**
 inizio della compilazione dello sprint backlog, creazione della project board, creazione della wiki
@@ -29,9 +57,9 @@ inizio dell'elaborazione della api per le user stories di view announcements e a
 **09/11/20**
 **daily scrum:**
 Lorezo Godi:
-#     Studiato il discorso delle API per sapere come funzionano, pensato che si potrebbe fare il DB con MongoDB (anche con valori randomici).
-#     Documentazione delle API.
-#     Mancanza di informazioni.
+# Studiato il discorso delle API per sapere come funzionano, pensato che si potrebbe fare il DB con MongoDB (anche con valori randomici).
+# Documentazione delle API.
+# Mancanza di informazioni.
 
 Martina Vincoli:
 # Iniziato a guardare dei tutorial su RESTful API, come funziona Apiary.
@@ -47,7 +75,6 @@ Sofia Zanrosso:
 # Informata sull'utilizzo di Apiary, iniziato a guardare dei tutorial su RESTful API, provato a documentare alcune API, stesura del burndown chart.
 # Informarmi e cercare di fare altre API.
 # La mancanza di materiale su cui basarmi.
-
 
 **10/11/20**
 **daily scrum:**
