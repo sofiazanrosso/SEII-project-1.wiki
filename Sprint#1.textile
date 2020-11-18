@@ -267,3 +267,25 @@ Sofia Zanrosso:
 # 2 ore di lavoro con Martina per lo Sprint Review della week 1 e risoluzione di conflitti di merge nel progetto.
 # Implementazione del metodo REST: board e categories.
 # Problemi di conflitti.
+
+**18/11/20**
+**daily scrum:**
+Lorenzo Godi:
+# Guardato le lezioni di esercitazione su Git e vue.js.
+# Lavoro di gruppo (meeting) e frontend.
+# Nessuna difficoltà.
+
+Martina Vincoli:
+# Lavorato con Sofia (2 ore) e ricerche su come fare la GET della GET.
+# Lavoro di gruppo (meeting).
+# Sono bloccata e non so come andare avanti.
+
+Leonardo Xompero:
+# Form per inserire i dati di grafica, Heroku, Jest (3 ore).
+# Lavoro di gruppo (meeting) e Heroku.
+# Nessuna difficoltà.
+
+Sofia Zanrosso:
+# Lavorato con Martina (2 ore) e ricerche su come fare la GET della GET.
+# Lavoro di gruppo (meeting) e Heroku.
+# Bloccata sulla GET della GET.
