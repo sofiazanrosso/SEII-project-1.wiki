@@ -286,24 +286,24 @@ Sofia Zanrosso:
 **19/11/20**
 
 Lorenzo Godi:
-#   
-#   
-#   
+# 2 ore di lavoro di gruppo (risoluzione della GET nella GET), versione base per la keyword searching (3 ore).
+# Keyword searching.
+# Usare rejex.
 
 Martina Vincoli:
-#  
-#  
-#  
+# 2 ore di lavoro di gruppo (risoluzione della GET nella GET).
+# GET nella GET di board, aggiunta titolo agli annunci.
+# Nessuna difficoltà e poco tempo.
 
 Leonardo Xompero:
-#  
-#  
-#  
+# 2 ore di lavoro di gruppo (risoluzione della GET nella GET).
+# Documentazione su altri concetti.
+# Nessuna difficoltà.
 
 Sofia Zanrosso:
-#  
-#  
-#  
+# 2 ore di lavoro di gruppo (risoluzione della GET nella GET).
+# GET nella GET di board, aggiunta titolo agli annunci.
+# Nessuna difficoltà e poco tempo.
 
 ***
 
