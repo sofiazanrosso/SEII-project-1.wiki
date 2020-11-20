@@ -11,6 +11,7 @@ Sprint planning: "sprint backlog":https://docs.google.com/spreadsheets/d/1G0BlDh
 ***
 
 Team working: [descrizione di come abbiamo lavorato in gruppo]
+Workflow: [descrizione]
 
 ***
 
