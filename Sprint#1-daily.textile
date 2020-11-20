@@ -310,24 +310,24 @@ Sofia Zanrosso:
 **20/11/20**
 
 Lorenzo Godi:
-#   
-#   
-#   
+# 3 ore di keyword searching.
+# Immagini.
+# Mancanza di tempo.
 
 Martina Vincoli:
-#  
-#  
-#  
+# 2 ore di lavoro con Sofia per la GET announcements e GET flyers in board, risolto qualche errore, aggiunto titoli; 2 ora di lavoro con Leonardo per la UI e la GET board.
+# Continuazione con il lavoro della GET, menù a tendina nelle categories della UI.
+# Difficoltà con la GET, problemi con il sincronismo.
 
 Leonardo Xompero:
-#  
-#  
-#  
+# 2 ora di lavoro con Martina per la UI e la GET board.
+# Documentazione su test case e funzione GET.
+# Problema di gestione.
 
 Sofia Zanrosso:
-#  
-#  
-#  
+# 2 ore di lavoro con Martina per la GET announcements e GET flyers in board, risolto qualche errore, aggiunto titoli.
+# Continuazione con il lavoro della GET, menù a tendina nelle categories della UI.
+# Difficoltà con la GET.
 
 ***
 
