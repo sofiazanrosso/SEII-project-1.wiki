@@ -334,24 +334,24 @@ Sofia Zanrosso:
 **21/11/20**
 
 Lorenzo Godi:
-#   
-#   
-#   
+# Implementazione delle immagini salvate in mongoDB (3 ore).
+# Vado avanti con l'implementazione.
+# Difficoltà a trovare la documentazione.
 
 Martina Vincoli:
-#  
-#  
-#  
+# 2 ore con Leonardo e 2 ore con Sofia sull'interfaccia.
+# Guardo le lezioni di laboratorio.
+# Non avevo capito bene il funzionamento di alcune cose.
 
 Leonardo Xompero:
-#  
-#  
-#  
+# Implementato l'interfaccia per il delete (2 ore).
+# Implementazione dell'interfaccia della board.
+# Qualche problema con i moduli da importare.
 
 Sofia Zanrosso:
-#  
-#  
-#  
+# Lavorato con Martina (2 ore) nella UI, nella selezione delle categories.
+# Documentazione su Heroku.
+# Nessuna in particolare.
 
 ***
 
@@ -376,6 +376,18 @@ Sofia Zanrosso:
 #  
 #  
 #  
+
+***
+
+**ANALISI WEEK 2:**
+
+[img burndown]
+
+**Sprint Review**
+
+***
+
+**WEEK 3:**
 
 ***
 
