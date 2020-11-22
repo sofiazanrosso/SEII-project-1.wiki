@@ -358,7 +358,7 @@ Sofia Zanrosso:
 **22/11/20**
 
 Lorenzo Godi:
-#   
+# 
 #   
 #   
 
@@ -373,9 +373,9 @@ Leonardo Xompero:
 #  
 
 Sofia Zanrosso:
-#  
-#  
-#  
+# Documentazione su Heroku.
+# Documentazione su Heroku.
+# Mancanza di tempo.
 
 ***
 
