@@ -26,10 +26,14 @@ Questa prima settimana di sprint è stata particolarmente complessa in quanto no
 Alla fine della settimana abbiamo le idee più chiare e siamo dunque riusciti a fare la prima parte del lavoro, come prestabilito dallo sprint backlog progettato.
 
 bq. Sprint review week 2:
-[review 2]
+Rispetto alla prima settimana di sprint, le ore di lavoro, la produttività e i meeting di gruppo sono aumentate.
+Ci sono comunque state delle difficoltà ma risolte in tempi più brevi anche grazie alle videochiamate in cui discutevamo insieme.
+Alcune difficoltà sono sopraggiunte al mutare delle richieste per la consegna del progetto.
+Si è lavorato soprattutto a coppie e ciò ha permesso un maggior coinvolgimento e dialogo tra tutti i membri del gruppo.
 
 Team working: 
-[descrizione di come abbiamo lavorato in gruppo]
+Ogni mattina nel daily scrum ci siamo confrontati sui vari problemi e ci siamo divisi il lavoro da fare.
+Soprattutto nella seconda settimana di Sprint si è lavorato a coppie e in gruppo. Tutto ciò è stato descritto nella wiki Sprint#1 daily dove 
 
 Workflow: 
 [descrizione]
