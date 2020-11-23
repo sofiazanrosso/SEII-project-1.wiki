@@ -358,23 +358,23 @@ Sofia Zanrosso:
 **22/11/20**
 
 Lorenzo Godi:
-# 
-#   
-#   
+# Non ho lavorato sul progetto.
+# Immagini.
+# Nessuna difficoltà.
 
 Martina Vincoli:
-#  
-#  
-#  
+# Non ho lavorato sul progetto.
+# Guardare le lezioni e lavorare sul progetto.
+# Motivi di salute.
 
 Leonardo Xompero:
-#  
-#  
-#  
+# Implementato la getAll, la delete per i flyer e corretto alcuni errori ( circa 2-3 ore).
+# Provo ad implementare i test.
+# Nessuna.
 
 Sofia Zanrosso:
-# Documentazione su Heroku.
-# Documentazione su Heroku.
+# Documentazione sul testing.
+# Documentazione sul testing.
 # Mancanza di tempo.
 
 ***
@@ -394,24 +394,24 @@ Sofia Zanrosso:
 **23/11/20**
 
 Lorenzo Godi:
-#   
-#   
-#   
+# Lavorato 1 ora con Martina.
+# Immagini.
+# Nessuna difficoltà.
 
 Martina Vincoli:
-#  
-#  
-#  
+# Lavorato 1 ora con Lorenzo.
+# Riguardare le lezioni.
+# Non avevo le idee chiare su cosa fare.
 
 Leonardo Xompero:
-#  
-#  
-#  
+# Provato ad implementare i test (3/4 ore).
+# Continuo a implementare l'interfaccia.
+# Jest.
 
 Sofia Zanrosso:
-#  
-#  
-#  
+# Guardato i video sul testing.
+# Continuo con i video sul testing e provo a lavorare sul progetto.
+# Mancanza di tempo.
 
 ***
 
