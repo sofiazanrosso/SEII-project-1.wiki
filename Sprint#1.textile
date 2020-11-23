@@ -3,7 +3,7 @@
 ***
 
 **Goal Sprint#1:**
-Data l'inesperienza, in questo primo sprint, ci concentriamo nell'imparare più cose possibili e implementare le user stories principali collaborando tra di noi.
+Given our inexperience, in this first sprint, we will focus on learning as much as possible and implementing the main user stories by collaborating with each other.
 
 ***
 
@@ -22,18 +22,20 @@ Project board:
 Dinamiche di gruppo:
 
 bq. Sprint review week 1:
-Questa prima settimana di sprint è stata particolarmente complessa in quanto non avevamo le idee chiare su come strutturare il lavoro e su come effettivamente mettere in pratica le nozioni apprese a lezione. Ci siamo quindi presi del tempo per studiare anche da fonti esterne (documentazione e tutorial online), e ritrovandoci quindi obbligati a dedicare meno tempo all'effettiva implementazione.
-Alla fine della settimana abbiamo le idee più chiare e siamo dunque riusciti a fare la prima parte del lavoro, come prestabilito dallo sprint backlog progettato.
+This first week of sprint has been particularly complex as we didn't have clear ideas on how to structure the work and how to actually put into practice the notions learned in class.
+We therefore took some time to study from external sources as well (online documentation and tutorials), and therefore found ourselved obliged to spend less time on the actual implementation.
+At the end of the week we have clearer ideas and we were therefore able to do the first part of the work, as predetermined by the sprint blacklog designed.
 
 bq. Sprint review week 2:
-Rispetto alla prima settimana di sprint, le ore di lavoro, la produttività e i meeting di gruppo sono aumentate.
-Ci sono comunque state delle difficoltà ma risolte in tempi più brevi anche grazie alle videochiamate in cui discutevamo insieme.
-Alcune difficoltà sono sopraggiunte al mutare delle richieste per la consegna del progetto.
-Si è lavorato soprattutto a coppie e ciò ha permesso un maggior coinvolgimento e dialogo tra tutti i membri del gruppo.
+Compared to the first week of Sprint, working hours, productivity and group meetings have increased.
+Difficulties were resolved in a shorter time also thanks to the video calls in which we discussed together.
+Some problems have arisen with the changing requests for the delivery of the project.
+We worked mainly in pairs and this allowed a greater involvement and dialogue between all the members of the group.
 
 Team working: 
-Ogni mattina nel daily scrum ci siamo confrontati sui vari problemi e ci siamo divisi il lavoro da fare.
-Soprattutto nella seconda settimana di Sprint si è lavorato a coppie e in gruppo. Tutto ciò è stato descritto nella wiki Sprint#1 daily dove ogni componente ha espresso con chi ha svolto determinati compiti.
+Every morning in the daily scrum we discussed the various problems and shared the work to be done.
+Especially in the second week of Sprint, we worked in pairs and in groups.
+All of this was described in the Sprint#1 daily wiki where each member expressed who they performed certain tasks with.
 
 Workflow: 
 [descrizione]
