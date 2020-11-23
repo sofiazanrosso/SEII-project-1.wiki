@@ -3,7 +3,7 @@
 ***
 
 **Goal Sprint#1:**
-[descrizione del goal dello sprint#1]
+Data l'inesperienza, in questo primo sprint, ci concentriamo nell'imparare più cose possibili e implementare le user stories principali collaborando tra di noi.
 
 ***
 
@@ -33,7 +33,7 @@ Si è lavorato soprattutto a coppie e ciò ha permesso un maggior coinvolgimento
 
 Team working: 
 Ogni mattina nel daily scrum ci siamo confrontati sui vari problemi e ci siamo divisi il lavoro da fare.
-Soprattutto nella seconda settimana di Sprint si è lavorato a coppie e in gruppo. Tutto ciò è stato descritto nella wiki Sprint#1 daily dove 
+Soprattutto nella seconda settimana di Sprint si è lavorato a coppie e in gruppo. Tutto ciò è stato descritto nella wiki Sprint#1 daily dove ogni componente ha espresso con chi ha svolto determinati compiti.
 
 Workflow: 
 [descrizione]
