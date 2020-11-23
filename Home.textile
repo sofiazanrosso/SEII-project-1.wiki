@@ -1,4 +1,8 @@
+**PARTE INTRODUTTIVA:**
+
 **group id:** 1
+
+***
 
 **github accounts:**
 
@@ -7,6 +11,8 @@ MartinaVin
 leonardo-xompero
 sofiazanrosso
 
+***
+
 **students list:**
 
 Godi Lorenzo, 201523, lorenzo.godi@studenti.unitn.it
@@ -14,8 +20,17 @@ Vincoli Martina, 201549, martina.vincoli@studenti.unitn.it
 Xompero Leonardo, 201645, leonardo.xompero@studenti.unitn.it
 Zanrosso Sofia, 201601, sofia.zanrosso@studenti.unitn.it
 
+***
 
 "link to the Sprint backlog spreadsheet":https://docs.google.com/spreadsheets/d/1G0BlDhaz5KO1hbMYS_E1h0F49Ziom7jyBJAD9vJ3K0M/edit?usp=sharing
+
+***
+
+[link apiary]
+[link heroku]
+[architettura]
+[organizzazione repository]
+[strategia di branching]
 
 **Definition of "Done":**
 - code is adequately commented
@@ -23,5 +38,7 @@ Zanrosso Sofia, 201601, sofia.zanrosso@studenti.unitn.it
 - main functions are reviewed by all members of the team
 - documentation is written and reviewed
 - code is committed and merged into the distributed version control system
+
+***
 
 "Slack channel":https://join.slack.com/t/group1-flm7275/shared_invite/zt-j21mv7xs-jOJY9uxbMK3hi_fsdVkvQw
