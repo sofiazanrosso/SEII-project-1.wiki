@@ -31,6 +31,7 @@ Sprint review week 2:
 
 **Sprint demo (24 nov):**
 [link a Heroku e how to demo]
+tabella del "testing":https://drive.google.com/file/d/1zTJMphr8rBMBoWYqQRSubvAcZNPI4FJK/view?usp=sharing
 
 ***
 
