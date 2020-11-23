@@ -26,8 +26,8 @@ Zanrosso Sofia, 201601, sofia.zanrosso@studenti.unitn.it
 
 ***
 
-[link apiary]
-[link heroku]
+Apiary: "link":https://github.com/sofiazanrosso/SEII-project-1/blob/main/swagger.yaml
+Heroku: [link heroku]
 [architettura]
 [organizzazione repository]
 [strategia di branching]
