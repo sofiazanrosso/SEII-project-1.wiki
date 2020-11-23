@@ -2,42 +2,53 @@
 
 ***
 
-Goal Sprint#1: [descrizione del goal dello sprint#1]
+**Goal Sprint#1:**
+[descrizione del goal dello sprint#1]
 
 ***
 
-Sprint planning: "sprint backlog":https://docs.google.com/spreadsheets/d/1G0BlDhaz5KO1hbMYS_E1h0F49Ziom7jyBJAD9vJ3K0M/edit?usp=sharing
+**Sprint Planning:**
+
+Sprint backlog:
+"sprint backlog":https://docs.google.com/spreadsheets/d/1G0BlDhaz5KO1hbMYS_E1h0F49Ziom7jyBJAD9vJ3K0M/edit?usp=sharing
+
+Project board:
+"Projects/projectboard":https://github.com/sofiazanrosso/SEII-project-1/projects/1
 
 ***
 
-Team working: [descrizione di come abbiamo lavorato in gruppo]
-Workflow: [descrizione]
+**Sprint:**
 
-***
+Dinamiche di gruppo:
 
-**Riassunto dei daily scrum:**
-
-Sprint review week 1:
+bq. Sprint review week 1:
 Questa prima settimana di sprint è stata particolarmente complessa in quanto non avevamo le idee chiare su come strutturare il lavoro e su come effettivamente mettere in pratica le nozioni apprese a lezione. Ci siamo quindi presi del tempo per studiare anche da fonti esterne (documentazione e tutorial online), e ritrovandoci quindi obbligati a dedicare meno tempo all'effettiva implementazione.
 Alla fine della settimana abbiamo le idee più chiare e siamo dunque riusciti a fare la prima parte del lavoro, come prestabilito dallo sprint backlog progettato.
 
-Sprint review week 2:
+bq. Sprint review week 2:
 [review 2]
 
-**Burndown chart finale:**
-[grafico finale]
+Team working: 
+[descrizione di come abbiamo lavorato in gruppo]
+
+Workflow: 
+[descrizione]
+
+Burndown chart:
+[img burndown chart finale]
+
+Test cases:
+tabella del "testing":https://drive.google.com/file/d/1zTJMphr8rBMBoWYqQRSubvAcZNPI4FJK/view?usp=sharing
 
 ***
 
 **Sprint demo (24 nov):**
 [link a Heroku e how to demo]
-tabella del "testing":https://drive.google.com/file/d/1zTJMphr8rBMBoWYqQRSubvAcZNPI4FJK/view?usp=sharing
 
 ***
 
 **Sprint Retrospective (25 nov):**
 [commenti di fine sprint]
-
 
 ***
 
