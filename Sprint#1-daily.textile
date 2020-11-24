@@ -201,8 +201,9 @@ Per quanto riguarda il resto, abbiamo deciso di mantenere le ore prestabilite.
 
 Ore aggiornate di lavoro totale: 115
 
-Questa prima settimana di sprint è stata particolarmente complessa in quanto non avevamo le idee chiare su come strutturare il lavoro e su come effettivamente mettere in pratica le nozioni apprese a lezione. Ci siamo quindi presi del tempo per studiare anche da fonti esterne (documentazione e tutorial online), e ritrovandoci quindi obbligati a dedicare meno tempo all'effettiva implementazione.
-Alla fine della settimana abbiamo le idee più chiare e siamo dunque riusciti a fare la prima parte del lavoro, come prestabilito dallo sprint backlog progettato.
+This first week of sprint has been particularly complex as we didn’t have clear ideas on how to structure the work and how to actually put into practice the notions learned in class.
+We therefore took some time to study from external sources as well (online documentation and tutorials), and therefore found ourselved obliged to spend less time on the actual implementation.
+At the end of the week we have clearer ideas and we were therefore able to do the first part of the work, as predetermined by the sprint blacklog designed.
 
 
 ***
@@ -427,17 +428,17 @@ Lorenzo Godi:
 #   
 
 Martina Vincoli:
-#  
-#  
-#  
+# 2 ore di workshop a lezione, 7 ore di lavoro con Sofia per la conversione del design delle API con swagger, commenti del codice, lavoro sulla UI, popolazione del database degli announcements, problemi con Heroku (anche con Leonardo).
+# Vado avanti con il CSS. 
+# Non sapevo usare bootstrap.
 
 Leonardo Xompero:
-#  
-#  
-#  
+# 7 ore di lavoro con Heroku, interfaccia, metodo della selezione categorie, test (senza successo).
+# Heroku.
+# Principalmente test e Heroku non riconosceva il linguaggio.
 
 Sofia Zanrosso:
-# 7 ore di lavoro con Martina per la conversione del design delle API con swagger, commenti del codice, lavoro sulla UI, popolazione del database degli announcements, problemi con Heroku (anche con Leonardo).
+# 2 ore di workshop a lezione, 7 ore di lavoro con Martina per la conversione del design delle API con swagger, commenti del codice, lavoro sulla UI, popolazione del database degli announcements, problemi con Heroku (anche con Leonardo).
 # Heroku e demo (?).
 # Problemi con il deploy di Heroku e problemi con Apiary (che ha cancellato tutte le modifiche fatte). 
 
