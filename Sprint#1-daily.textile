@@ -383,7 +383,11 @@ Sofia Zanrosso:
 
 !https://github.com/sofiazanrosso/SEII-project-1/blob/main/burndown_22_11.PNG?raw=true(burndown chart week 2)!
 
-**Sprint Review**
+**Sprint Review:**
+Compared to the first week of Sprint, working hours, productivity and group meetings have increased.
+Difficulties were resolved in a shorter time also thanks to the video calls in which we discussed together.
+Some problems have arisen with the changing requests for the delivery of the project.
+We worked mainly in pairs and this allowed a greater involvement and dialogue between all the members of the group.
 
 ***
 
