@@ -433,9 +433,9 @@ Leonardo Xompero:
 #  
 
 Sofia Zanrosso:
-#  
-#  
-#  
+# 7 ore di lavoro con Martina per la conversione del design delle API con swagger, commenti del codice, lavoro sulla UI, popolazione del database degli announcements, problemi con Heroku (anche con Leonardo).
+# Heroku e demo (?).
+# Problemi con il deploy di Heroku e problemi con Apiary (che ha cancellato tutte le modifiche fatte). 
 
 ***
 
