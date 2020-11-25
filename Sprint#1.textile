@@ -19,29 +19,27 @@ Project board:
 
 **Sprint:**
 
-Dinamiche di gruppo:
-
-bq. Sprint review week 1:
-This first week of sprint has been particularly complex as we didn't have clear ideas on how to structure the work and how to actually put into practice the notions learned in class.
-We therefore took some time to study from external sources as well (online documentation and tutorials), and therefore found ourselved obliged to spend less time on the actual implementation.
-At the end of the week we have clearer ideas and we were therefore able to do the first part of the work, as predetermined by the sprint blacklog designed.
-
-bq. Sprint review week 2:
+**Group’s dynamics:**
+Week 1:
+This first week of sprint has been particularly complex as we didn’t have clear ideas on how to structure the work and how to actually put into practice the notions learned in class.
+We therefore took some time to study from external sources as well (online documentation and tutorials), and therefore found ourselves obliged to spend less time on the actual implementation.
+At the end of the week we have clearer ideas and we were therefore able to do the first part of the work, as predetermined by the sprint backlog designed.
+ 
+Week 2:
 Compared to the first week of Sprint, working hours, productivity and group meetings have increased.
 Difficulties were resolved in a shorter time also thanks to the video calls in which we discussed together.
 Some problems have arisen with the changing requests for the delivery of the project.
 We worked mainly in pairs and this allowed a greater involvement and dialogue between all the members of the group.
-
-Team working: 
+	
+Team working:
 Every morning in the daily scrum we discussed the various problems and shared the work to be done.
 Especially in the second week of Sprint, we worked in pairs and in groups.
 All of this was described in the Sprint#1 daily wiki where each member expressed who they performed certain tasks with.
+For our daily scrums see Wiki Sprint#1daily.
 
-Workflow: 
-[descrizione]
-
-Burndown chart:
-[img burndown chart finale]
+After we started the Sprint, we quickly realized that we deeply underestimated the amount of extra study we needed to do in order to complete this project. We were really inexperienced and we spent most of the first week researching tutorials and material to find information.
+We didn't know how to use GitHub, so we had to experiment with it. The branching strategy pretty much failed, but we believe that we are now more prepared for the second sprint, during which we hope to manage to develop all the features we had in mind.
+We found ourselves in great difficulty, and we felt the need to put aside other university work and add a lot of hours to our initial backlog.
 
 Test cases:
 tabella del "testing":https://drive.google.com/file/d/1zTJMphr8rBMBoWYqQRSubvAcZNPI4FJK/view?usp=sharing
@@ -49,13 +47,24 @@ tabella del "testing":https://drive.google.com/file/d/1zTJMphr8rBMBoWYqQRSubvAcZ
 ***
 
 **Sprint demo (24 nov):**
-[link a Heroku e how to demo]
+Our idea is to create a university digital bulletin board from which students can view news from the secretariat, read announcements or flyers posted by other students.
+From the html page we created with a Bootstrap’s template, it is possible to:
+* view all announcements and flyers or select, by designed buttons, the contents we want to see
+* add announcements or flyers by the add buttons
+* select by category which kind of announcement/flyer we want to see
+Every announcement or flyer added is loaded into the database we used (MongoDB).
+
 
 ***
 
 **Sprint Retrospective (25 nov):**
-[commenti di fine sprint]
+In general, it has been a very complex Sprint for each member of the group. 
+The organization did not work well, mainly because our bases on the matter were very vague.
+We, therefore, tried, whenever possible, to work all four together to support each other and to try to complete the goal we set.
+The main problems were in the initial part when we found ourselves disoriented: we had to take some days to think about how to start.
+Furthermore, being inexperienced in JavaScript caused us to waste essential hours of work to fill in the gaps in the matter.
+All of this led us to the “loss” of almost a week of Sprint.
+Other difficulties we encountered were in testing and deployment, to which we dedicated several days of work.
+In the first Sprint, group work worked well, especially in pairs: it was moral and psychological support for each of us who, finding it difficult to work alone, found comfort in the presence of another member of the group.
 
 ***
-
-per la raccolta dei daily scrum vedere la wiki <pre><code>Sprint#1 daily</code></pre>
