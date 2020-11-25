@@ -447,23 +447,23 @@ Sofia Zanrosso:
 **25/11/20**
 
 Lorenzo Godi:
-#   
-#   
-#   
+# Modificato la fetch della keyword, spostato client.js.
+# Collegamento della pipeline di github a heroku, sistemare i test, togliere la stringa di connessione al database.
+# Nessuna difficoltà.
 
 Martina Vincoli:
-#  
-#  
-#  
+# Lavorato nel template con Sofia e Leonardo.
+# Vado avanti con il template.
+# Nessuna difficoltà.
 
 Leonardo Xompero:
-#  
-#  
-#  
+# Heroku, implementazione schema di test (8 ore).
+# Nuovo deploy di Heroku.
+# Heroku.
 
 Sofia Zanrosso:
-#  
-#  
-#  
+# Lavorato nel template (con Martina e Leonardo), cominciato a scrivere il file della consegna, rifatto il burndown chart (con Lorenzo).
+# Finisco il file della consegna, vado avanti con il template.
+# Nessuna difficoltà
 
 ***
