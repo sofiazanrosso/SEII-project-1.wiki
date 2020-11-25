@@ -1,4 +1,4 @@
-**PARTE INTRODUTTIVA:**
+**INTRODUCTIVE PART:**
 
 **group id:** 1
 
@@ -27,10 +27,7 @@ Zanrosso Sofia, 201601, sofia.zanrosso@studenti.unitn.it
 ***
 
 Apiary: "link":https://github.com/sofiazanrosso/SEII-project-1/blob/main/swagger.yaml
-Heroku: [link heroku]
-[architettura]
-[organizzazione repository]
-[strategia di branching]
+Heroku: "link":https://university-bulletin-board.herokuapp.com
 
 **Definition of "Done":**
 - code is adequately commented
@@ -38,7 +35,3 @@ Heroku: [link heroku]
 - main functions are reviewed by all members of the team
 - documentation is written and reviewed
 - code is committed and merged into the distributed version control system
-
-***
-
-"Slack channel":https://join.slack.com/t/group1-flm7275/shared_invite/zt-j21mv7xs-jOJY9uxbMK3hi_fsdVkvQw
