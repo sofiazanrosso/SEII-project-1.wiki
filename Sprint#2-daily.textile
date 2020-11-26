@@ -7,6 +7,10 @@ legenda:
 
 ***
 
+**WEEK 1:**
+
+***
+
 **26/11/20**
 
 Lorenzo Godi:
@@ -99,6 +103,17 @@ Sofia Zanrosso:
 # 
 # 
 # 
+
+***
+
+**ANALISI WEEK 1:**
+
+Sprint review:
+[...]
+
+***
+
+**WEEK 2:**
 
 ***
 
@@ -270,6 +285,17 @@ Sofia Zanrosso:
 
 ***
 
+**ANALISI WEEK 2:**
+
+Sprint review:
+[...]
+
+***
+
+**WEEK 3:**
+
+***
+
 **07/12/20**
 
 Lorenzo Godi:
@@ -435,6 +461,17 @@ Sofia Zanrosso:
 # 
 # 
 # 
+
+***
+
+**ANALISI WEEK 3:**
+
+Sprint review:
+[...]
+
+***
+
+**WEEK 4:**
 
 ***
 
