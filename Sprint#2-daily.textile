@@ -1,0 +1,22 @@
+**26/11/20**
+Lorenzo Godi:
+# Lavorato sulla consegna finale dello Sprint#1, spostato alcune cartelle, sistemato la windows.location.
+# Guarderò l'autenticazione e a livello di database come sistemare gli utenti.
+# Problemi con il progetto e deploy.
+
+Martina Vincoli:
+# Lavorato all'interfaccia (3 ore), lavoro di gruppo (4 ore).
+# Lavorare sull'interfaccia.
+# Problemi con cards column.
+
+Leonardo Xompero:
+# Lavoro di gruppo (4 ore), deploy (2 ore).
+# Autenticazione.
+# Nessuna difficoltà
+
+Sofia Zanrosso:
+# File della consegna (2 ore) , interfaccia (1 ore), testing (2 ore), lavoro di gruppo (4 ore).
+# Lavorare sull'interfaccia.
+# Difficoltà nei testing.
+
+***
