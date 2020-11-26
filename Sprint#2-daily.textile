@@ -1,4 +1,14 @@
+**RACCOLTA DI TUTTI I DAILY SCRUM:**
+
+legenda:
+# cosa hai fatto ieri?
+# cosa farai oggi?
+# che difficoltà hai avuto ieri?
+
+***
+
 **26/11/20**
+
 Lorenzo Godi:
 # Lavorato sulla consegna finale dello Sprint#1, spostato alcune cartelle, sistemato la windows.location.
 # Guarderò l'autenticazione e a livello di database come sistemare gli utenti.
@@ -18,5 +28,436 @@ Sofia Zanrosso:
 # File della consegna (2 ore) , interfaccia (1 ore), testing (2 ore), lavoro di gruppo (4 ore).
 # Lavorare sull'interfaccia.
 # Difficoltà nei testing.
+
+***
+
+**27/11/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**28/11/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+**29/11/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**30/11/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**01/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**02/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**03/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**04/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**05/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**06/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**07/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**08/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**09/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**10/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**11/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**12/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**13/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
+
+***
+
+**14/12/20**
+
+Lorenzo Godi:
+# 
+# 
+# 
+
+Martina Vincoli:
+# 
+# 
+# 
+
+Leonardo Xompero:
+# 
+# 
+# 
+
+Sofia Zanrosso:
+# 
+# 
+# 
 
 ***
