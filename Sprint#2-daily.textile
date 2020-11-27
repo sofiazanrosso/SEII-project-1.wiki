@@ -38,24 +38,24 @@ Sofia Zanrosso:
 **27/11/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Guardato dei tutorial, con Martina ho lavorato sulla search (3 ore).
+# Sistemare il problema della search, informarsi sull'autenticazione.
+# Trovato che c'è un problema nel modo in cui vengono cercate le date.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavorato con Sofia (1 ora) nell'interfaccia, con Lorenzo lavorato sulla search.
+# Sistemare il problema della search.
+# Problema nella search.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Non ho lavorato sul progetto.
+# Tutorial sull'autenticazione.
+# Nessuna difficoltà.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavorato (1 ora) con Martina sull'interfaccia di search, popolato il database.
+# Tutorial sull'autenticazione, sistemo add flyer.
+# Problemi con la search, non mostrava i risultati.
 
 ***
 
