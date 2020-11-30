@@ -62,24 +62,24 @@ Sofia Zanrosso:
 **28/11/20**
 
 Lorenzo Godi:
-# 
+# Lavorato con Martina (1 ora e mezza), autenticazione.
 # 
 # 
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavorato con Lorenzo (1 ora e mezza).
+# Non lo so ancora.
+# Non so come fare alcune cose.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Documentazione sull'autenticazione (propongo di usare JWT) (1 ora)
+# Autenticazione.
+# Nessuna.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Preparazione dello sprint backlog, project board e wiki per lo Sprint#2.
+# Documentazione su autenticazione.
+# Nessuna difficoltà.
 
 ***
 **29/11/20**
@@ -100,9 +100,9 @@ Leonardo Xompero:
 # 
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Documentazione su autenticazione (1 ora), proposta di un meeting per gestire i ruoli.
+# Documentazione su autenticazione per il meeting generale di lunedì (1 ora).
+# Nessuna difficoltà.
 
 ***
 
@@ -135,9 +135,9 @@ Leonardo Xompero:
 # 
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Documentazione su JWT.
+# Implementazione di login e logout, versioning delle API.
+# Nessuna difficoltà.
 
 ***
 
