@@ -82,22 +82,23 @@ Sofia Zanrosso:
 # Nessuna difficoltà.
 
 ***
+
 **29/11/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Autenticazione e Travis.
+# Autenticazione e Travis.
+# Problemi con Travis.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Documentazione sui tutorial (1 ora).
+# Non penso riuscirò a lavorare.
+# Nessuna difficoltà.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Non ho lavorato al progetto.
+# Non penso riuscirò a lavorare.
+# Nessuna difficoltà.
 
 Sofia Zanrosso:
 # Documentazione su autenticazione (1 ora), proposta di un meeting per gestire i ruoli.
@@ -120,23 +121,23 @@ Sprint review:
 **30/11/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Autenticazione e Travis e GitHub actions.
+# Autenticazione e test.
+# Problemi con autenticazione.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Non ho lavorato al progetto.
+# Tutorial per aggiungere l'immagine ai flyer.
+# Nessuna difficoltà.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Non ho lavorato al progetto.
+# Non ne ho idea.
+# Nessuna difficoltà.
 
 Sofia Zanrosso:
 # Documentazione su JWT.
-# Implementazione di login e logout, versioning delle API.
+# Versioning delle API.
 # Nessuna difficoltà.
 
 ***
