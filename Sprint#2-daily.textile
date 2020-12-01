@@ -145,24 +145,24 @@ Sofia Zanrosso:
 **01/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Lavoro di gruppo per l'organizzazione dello sprint (4 ore), flyers e bootstrap (2 ore).
+# Lavoro con Sofia e Martina su flyers.
+# Nessuna difficoltà.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavoro di gruppo per l'organizzazione dello sprint (4 ore), lavoro con Lorenzo sui bottoni delle categories (mezz'ora) e Leonardo su expiry date (2 ore)
+# Lavoro con Sofia e Lorenzo su flyers.
+# Niente in particolare.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavoro di gruppo per l'organizzazione dello sprint (4 ore), lavoro con Martina (2 ore).
+# Lavoro su expiry date e user board.
+# Nessuna.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavoro di gruppo per l'organizzazione dello sprint (4 ore), creazione delle GitHub actions.
+# Lavoro con Martina e Lorenzo su flyers.
+# Difficoltà di organizzazione.
 
 ***
 
