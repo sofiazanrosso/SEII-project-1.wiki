@@ -169,24 +169,24 @@ Sofia Zanrosso:
 **02/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Lavorato con Sofia e Martina alle immagini dei flyers (2 ore), lavoro di gruppo nelle breakout rooms sull'organizzazione dello user space (2 ore), lavoro sull'autenticazione frontend (3 ore).
+# Lavoro sui flyers e sull'autenticazione.
+# Problemi di salute.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavorato con Sofia e Lorenzo alle immagini dei flyers (2 ore), lavoro di gruppo nelle breakout rooms sull'organizzazione dello user space (2 ore), lavorato con Leonardo all'expiry date (3 ore).
+# Lavoro con Sofia sui flyers.
+# Il tipo di dato Date in javascript.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavoro di gruppo nelle breakout rooms sull'organizzazione dello user space (2 ore), lavoro con Martina sull'expiry date (3 ore).
+# Lavoro all'expiry date.
+# Il tipo di dato Date in javascript.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavorato con Martina e Lorenzo alle immagini dei flyers (2 ore), lavoro di gruppo nelle breakout rooms sull'organizzazione dello user space (2 ore).
+# Lavoro con Martina sui flyers.
+# Nessuna.
 
 ***
 
