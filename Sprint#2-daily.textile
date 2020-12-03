@@ -198,19 +198,19 @@ Lorenzo Godi:
 # 
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavorato ai flyers con Sofia da tutorial (1 ora).
+# Lavoro all'expiry date con Leonardo.
+# Chiedere a Lorenzo cosa ha fatto delle immagini.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavorato all'expiry date (1 ora).
+# Lavoro all'expiry date.
+# Nessuna.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavorato ai flyers con Martina da tutorial (1 ora).
+# Lavoro all'expiry date con Leonardo, API di user space.
+# Problemi con le immagini.
 
 ***
 
