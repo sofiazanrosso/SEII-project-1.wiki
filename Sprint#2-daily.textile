@@ -110,7 +110,11 @@ Sofia Zanrosso:
 **ANALISI WEEK 1:**
 
 Sprint review:
-[...]
+Pochi giorni dopo l'inizio dello sprint ci siamo resi conto di dover lavorare ulteriormente al backlog refinement, per precisare alcune user stories ed elminarne altre. Abbiamoavuto qualche difficoltà con l'autenticazione e la gestione delle immagini, però stiamo lavorando molto su questi aspetti. Stiamo cercando di rimanere nelle ore prestabilite, bilanciando il tempo da dedicare ad ogni corso.
+
+Ore aggiornate di lavoro totale: 200
+
+
 
 ***
 
