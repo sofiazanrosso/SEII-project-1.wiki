@@ -222,19 +222,19 @@ Lorenzo Godi:
 # 
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavorato su expiry date con Sofia e Leonardo (2 ore), meeting generale per user space.
+# Sprint review della settimana 1, template di user space (login e pagina principale).
+# Nessuna difficoltà.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavorato su expiry date con Martina e Sofia (2 ore), meeting generale per user space.
+# Lavoro su expiry date, flyers e autenticazione.
+# Nessuna.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavorato su expiry date con Martina e Leonardo (2 ore), meeting generale per user space.
+# Commenti del codice, versioning API, versione 2 Heroku.
+# Nessuna.
 
 ***
 
