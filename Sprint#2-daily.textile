@@ -197,9 +197,9 @@ Sofia Zanrosso:
 **03/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Non ho lavorato al progetto.
+# Non so se lavorerò al progetto.
+# Motivi di salute.
 
 Martina Vincoli:
 # Lavorato ai flyers con Sofia da tutorial (1 ora).
@@ -221,9 +221,9 @@ Sofia Zanrosso:
 **04/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Non ho lavorato al progetto.
+# Non so se lavorerò.
+# Motivi di salute.
 
 Martina Vincoli:
 # Lavorato su expiry date con Sofia e Leonardo (2 ore), meeting generale per user space.
@@ -245,24 +245,24 @@ Sofia Zanrosso:
 **05/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Lavoro di gruppo sullo user space (3 ore).
+# Continuazione del lavoro di gruppo, Apiary, organizzazione.
+# Nessuna difficoltà.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavoro di gruppo sullo user space (3 ore)
+# Continuazione del lavoro di gruppo, Apiary, organizzazione.
+# Nessuna difficoltà.
 
 Leonardo Xompero:
-# 
-# 
+# Lavoro di gruppo sullo user space (3 ore)
+# Continuazione del lavoro di gruppo, Apiary, organizzazione.
 # 
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Documentazione del codice, versione 2 di Heroku (2 ore), lavoro di gruppo sullo user space (3 ore)
+# Continuazione del lavoro di gruppo, Apiary, organizzazione.
+# Nessuna difficoltà.
 
 ***
 
