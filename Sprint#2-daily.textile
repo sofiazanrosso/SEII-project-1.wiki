@@ -293,7 +293,9 @@ Sofia Zanrosso:
 **ANALISI WEEK 2:**
 
 Sprint review:
-[...]
+In questa seconda settimana di Sprint#2, il lavoro è stato decisamente organizzato meglio. Si è cercato di lavorare in gruppo per poter confrontarci maggiormente in maniera diretta. Si è cominciato il lavoro relativo allo user space con l'obiettivo di dividere i ruoli per la prossima settimana.
+Le difficoltà maggiori sono state nell'ambito dei flyers, per i quali era necessario una cartella aggiuntiva non supportata da Heroku: si sta ancora cercando di risolvere il problema.
+Altre difficoltà emerse sono state causate soprattutto da problemi di salute relativi a membri del gruppo, quindi non sempre il lavoro è risultato fluido.
 
 ***
 
