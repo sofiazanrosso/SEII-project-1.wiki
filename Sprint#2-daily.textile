@@ -255,7 +255,7 @@ Martina Vincoli:
 # Nessuna difficoltà.
 
 Leonardo Xompero:
-# Lavoro di gruppo sullo user space (3 ore)
+# Lavoro di gruppo sullo user space (3 ore).
 # Continuazione del lavoro di gruppo, Apiary, organizzazione.
 # 
 
@@ -269,24 +269,24 @@ Sofia Zanrosso:
 **06/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Lavoro di gruppo sullo API dello user space (3 ore), fine sistemazione keyword searching (2 ore).
+# Non lavorerò al progetto.
+# Nessuna.
 
 Martina Vincoli:
-# 
+# Lavoro di gruppo sullo API dello user space (3 ore).
 # 
 # 
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavoro di gruppo sullo API dello user space (3 ore), implementazione delle query per expiry date (1 ora).
+# Implementazione del login dell'autenticazione.
+# Query con mongoose.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavoro di gruppo sullo API dello user space (3 ore).
+# Lettura e comprensione del codice altrui per poter proseguire con lo user space.
+# Nessuna.
 
 ***
 
