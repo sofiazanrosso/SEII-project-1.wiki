@@ -306,9 +306,9 @@ Altre difficoltà emerse sono state causate soprattutto da problemi di salute re
 **07/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Non ho lavorato al progetto.
+# Meeting di gruppo per l'organizzazione della settimana.
+# Nessuna difficoltà. 
 
 Martina Vincoli:
 # Lavoro con Sofia alla UI base di autenticazione e userspace (1 ora).
