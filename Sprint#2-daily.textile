@@ -311,14 +311,15 @@ Lorenzo Godi:
 # 
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavoro con Sofia alla UI base di autenticazione e userspace (1 ora).
+# Meeting di gruppo per l'organizzazione della settimana.
+# Nessuna difficoltà.
+
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavoro su log in, implementazione di expiry date (1 ora).
+# Meeting di gruppo per l'organizzazione della settimana.
+# Nessuna.
 
 Sofia Zanrosso:
 # Lavoro con Martina alla UI base di autenticazione e userspace (1 ora).
