@@ -346,9 +346,9 @@ Leonardo Xompero:
 # 
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Meeting di gruppo per l'organizzazione della settimana (2 ore), lavoro con Martina sull'immagine dei flyers (2 ore).
+# Lavoro con Martina sui flyers e testing.
+# UI di flyers, non prende le immagini.
 
 ***
 
