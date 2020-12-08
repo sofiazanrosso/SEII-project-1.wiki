@@ -336,9 +336,9 @@ Lorenzo Godi:
 # 
 
 Martina Vincoli:
-# 
-# 
-# 
+# Meeting di gruppo per l'organizzazione della settimana (2 ore), lavoro con Sofia sull'immagine dei flyers (2 ore).
+# Lavoro con Sofia sui flyers e testing.
+# UI di flyers, non prende le immagini.
 
 Leonardo Xompero:
 # 
