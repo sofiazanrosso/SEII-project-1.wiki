@@ -331,9 +331,9 @@ Sofia Zanrosso:
 **08/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Meeting di gruppo per l'organizzazione della settimana (2 ore).
+# Testing di auth.
+# Nessuna.
 
 Martina Vincoli:
 # Meeting di gruppo per l'organizzazione della settimana (2 ore), lavoro con Sofia sull'immagine dei flyers (2 ore).
@@ -341,9 +341,9 @@ Martina Vincoli:
 # UI di flyers, non prende le immagini.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Meeting di gruppo per l'organizzazione della settimana (2 ore), lavorato all'interfaccia della registrazione (1 ora).
+# L'interfaccia per il login.
+# Nessuna.
 
 Sofia Zanrosso:
 # Meeting di gruppo per l'organizzazione della settimana (2 ore), lavoro con Martina sull'immagine dei flyers (2 ore).
@@ -355,24 +355,24 @@ Sofia Zanrosso:
 **09/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Testing di auth (3 ore).
+# Finire con i test di auth.
+# Nessuna.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavorato con Martina ai test di announcements e flyers (2 ore).
+# Non lavorerò al progetto.
+# Difficoltà con response dei testi del GET:id.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Interfaccia per il login, test case per l'autenticazione (3 ore).
+# Lavoro sul token.
+# Nessuna.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavorato con Martina ai test di announcements e flyers (2 ore).
+# Vado avanti con i test di announcements e flyers, sistemo il burndown chart e cerco di risolvere il problema dei flyers.
+# Difficoltà con response dei testi del GET:id.
 
 ***
 
