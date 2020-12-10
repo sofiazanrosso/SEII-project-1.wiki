@@ -390,7 +390,7 @@ Martina Vincoli:
 
 Leonardo Xompero:
 # Autenticazione (1 ora).
-# Implementazione delle API di userspace (con Leonardo e Sofia).
+# Implementazione delle API di userspace (con Lorenzo, Martina e Sofia).
 # Come validare il token.
 
 Sofia Zanrosso:
