@@ -379,24 +379,24 @@ Sofia Zanrosso:
 **10/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Lavorato alle API di userspace (3 ore).
+# Continuo con le API, implementazione delle API di userspace (con Leonardo, Martina e Sofia).
+# Nessuna difficoltà.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Non ho lavorato al progetto.
+# Immagini dei flyers, template del file di consegna (con Sofia), implementazione delle API di userspace (con Leonardo, Lorenzo e Sofia).
+# Nessuna difficoltà.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Autenticazione (1 ora).
+# Implementazione delle API di userspace (con Leonardo e Sofia).
+# Come validare il token.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Testing di flyers e announcements (2 ore).
+# Immagini dei flyers, template del file di consegna (con Martina), implementazione delle API di userspace (con Leonardo, Lorenzo e Martina).
+# Problemi con il testing della POST di flyers.
 
 ***
 
