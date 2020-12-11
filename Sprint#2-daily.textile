@@ -403,22 +403,22 @@ Sofia Zanrosso:
 **11/12/20**
 
 Lorenzo Godi:
-# 
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore)
 # 
 # 
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore)
+# Testing e completamento UI, sistemare le immagini
+# Risolvere i conlitti nei merge
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore) + risoluzione errori (1 ore)
+# Sistemare le immagini e lavorare all'autenticazione
+# Risolvere i conlitti nei merge
 
 Sofia Zanrosso:
-# 
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore)
 # 
 # 
 
