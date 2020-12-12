@@ -403,24 +403,24 @@ Sofia Zanrosso:
 **11/12/20**
 
 Lorenzo Godi:
-# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore)
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore).
 # 
 # 
 
 Martina Vincoli:
-# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore)
-# Testing e completamento UI, sistemare le immagini
-# Risolvere i conlitti nei merge
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore).
+# Testing e completamento UI, sistemare le immagini.
+# Risolvere i conflitti nei merge.
 
 Leonardo Xompero:
-# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore) + risoluzione errori (1 ore)
-# Sistemare le immagini e lavorare all'autenticazione
-# Risolvere i conlitti nei merge
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore) + risoluzione errori (1 ore).
+# Sistemare le immagini e lavorare all'autenticazione.
+# Risolvere i conflitti nei merge.
 
 Sofia Zanrosso:
-# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore)
-# 
-# 
+# Lavoro di gruppo per definizione API user e user space, merge di alcuni branch (2 ore).
+# Testing e completamento UI, sistemare le immagini.
+# Risolvere i conflitti nei merge.
 
 ***
 
@@ -442,9 +442,9 @@ Leonardo Xompero:
 # 
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavoro ai testing di flyers e lavoro su branch s2-mainUI per la sistemazione dell'interfaccia con Martina (2 ore).
+# Lavoro sull'interfaccia con Martina e controlli di inserimento.
+# Nessuna difficoltà
 
 ***
 
