@@ -427,24 +427,24 @@ Sofia Zanrosso:
 **12/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Lavoro sulle API di user (6 ore).
+# Lavoro sul debug e frontend.
+# Nessuna difficoltà.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavoro ai testing di flyers e lavoro su branch s2-mainUI per la sistemazione dell'interfaccia con Sofia (2 ore).
+# Lavoro sull'interfaccia con Sofia e controlli di inserimento.
+# Nessuna difficoltà.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavoro sui flyers e errori minori (1 ora).
+# Continuazione lavoro sui flyers.
+# Nessuna difficoltà.
 
 Sofia Zanrosso:
 # Lavoro ai testing di flyers e lavoro su branch s2-mainUI per la sistemazione dell'interfaccia con Martina (2 ore).
 # Lavoro sull'interfaccia con Martina e controlli di inserimento.
-# Nessuna difficoltà
+# Nessuna difficoltà.
 
 ***
 
