@@ -451,24 +451,24 @@ Sofia Zanrosso:
 **13/12/20**
 
 Lorenzo Godi:
-# 
-# 
-# 
+# Lavoro di gruppo (3 ore): merging, immagini flyers e deploy.
+# GitHub actions, test mocha.
+# Nessuna.
 
 Martina Vincoli:
-# 
-# 
-# 
+# Lavoro con Sofia sulla UI principale (2 ore), lavoro di gruppo (3 ore): merging, immagini flyers e deploy.
+# Impostazione immagine di default dei flyers, eliminazione di alcuni announcements inutili, file di consegna milestone con Sofia. 
+# Nessuna.
 
 Leonardo Xompero:
-# 
-# 
-# 
+# Lavoro di gruppo (3 ore): merging, immagini flyers e deploy.
+# Testing e risoluzione problemi flyers.
+# Nessuna.
 
 Sofia Zanrosso:
-# 
-# 
-# 
+# Lavoro con Martina sulla UI principale (2 ore), lavoro di gruppo (3 ore): merging, immagini flyers e deploy.
+# Impostazione immagine di default dei flyers, eliminazione di alcuni announcements inutili, file di consegna milestone con Martina.
+# Nessuna.
 
 ***
 
@@ -484,6 +484,30 @@ Sprint review:
 ***
 
 **14/12/20**
+
+Lorenzo Godi:
+# Lavoro sui test (6 ore).
+# Meeting di gruppo, commit API autenticate e la struttura dei test.
+# Documentazione.
+
+Martina Vincoli:
+# Non ho lavorato al progetto.
+# Meeting di gruppo, file di consegna con Sofia e template css.
+# Nessuna.
+
+Leonardo Xompero:
+# Lavoro sui flyers (2 ore).
+# Meeting di gruppo.
+# Problemi con la path delle immagini.
+
+Sofia Zanrosso:
+# Lavoro sull'immagina dei flyers, eliminazione annunci.
+# Meeting di gruppo e file di consegna con Martina.
+# Problemi con addFly e la visualizzazione del singolo flyer.
+
+***
+
+**15/12/20**
 
 Lorenzo Godi:
 # 
