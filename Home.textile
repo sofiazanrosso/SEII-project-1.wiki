@@ -22,13 +22,6 @@ Zanrosso Sofia, 201601, sofia.zanrosso@studenti.unitn.it
 
 ***
 
-"link to the Sprint backlog spreadsheet":https://docs.google.com/spreadsheets/d/1G0BlDhaz5KO1hbMYS_E1h0F49Ziom7jyBJAD9vJ3K0M/edit?usp=sharing
-
-***
-
-Apiary: "link":https://github.com/sofiazanrosso/SEII-project-1/blob/main/swagger.yaml
-Heroku: "link":https://university-bulletin-board.herokuapp.com
-
 **Definition of "Done":**
 - code is adequately commented
 - code is reviewed/tested by another member of the team
