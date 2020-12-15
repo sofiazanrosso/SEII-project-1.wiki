@@ -109,7 +109,6 @@ Sofia Zanrosso:
 
 **ANALISI WEEK 1:**
 
-Sprint review:
 After the first few days, we quickly realized that we needed to work on the backlog refinement some more, to have more precise user stories and to delete some other ones. We struggled with authentication and images’ managing, but we are now working a lot on these aspects of the project.
 We’re trying our best to stick on the pre-established hour count, balancing our time between every course.
 
@@ -289,7 +288,6 @@ Sofia Zanrosso:
 
 **ANALISI WEEK 2:**
 
-Sprint review:
 This week we were definitely more organized. We tried working in group so that we were able to discuss together on the issues we had. We started working on the user space and we set as aim to have more defined roles for the following week.
 The main difficulties were on the flyers, for which we had to add another folder, which was not supported by Heroku. We are still working on solving this problem.
 Other difficulties were caused by health problems within group members, so the workflow wasn’t always as smooth as planned.
@@ -471,7 +469,6 @@ Sofia Zanrosso:
 
 **ANALISI WEEK 3:**
 
-Sprint review:
 This week we worked on the user space and testing. We also improved the UI, trying to make it similar to the uniTN’s site one.
 We had problems with the flyers’ image and we’re still working on it.
 We worked mainly in pairs but also in groups to facilitate the organization.
