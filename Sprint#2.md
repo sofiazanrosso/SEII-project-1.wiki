@@ -46,12 +46,27 @@ Test cases: [link to the test cases](https://docs.google.com/spreadsheets/d/1ZhM
 ***
 
 **Sprint demo (14 dic):**
-[...]
 
+Our idea is to create a university digital bulletin board from which students can view news from the secretariat, read announcements or flyers posted by other students and see their own announcements and flyers.
+
+From the html page, created from a Bootstrap’s template, it is possible to:
+* view all announcements and flyers or select, by designed buttons, the contents we want to see
+* add announcements or flyers by the add buttons, if logged in
+* select by category which kind of announcement/flyer we want to see
+* view the user’s private space (if logged) with own announcements and flyers, even the expired ones
+Every added announcement or flyer is loaded into the database we used (MongoDB).
 
 ***
 
 **Sprint Retrospective (15 dic):**
-[...]
+
+For this Sprint we were definitely more prepared than the first one.
+
+We knew it would have taken us a lot of time so we decided, from the beginning, to intensify our amount of hours (200h).
+
+The organization worked well: every week we had a group meeting to set the volunteers. We also used this opportunity to talk about what we did in a more specific way, to solve any doubts and to work together.
+
+We encountered difficulties on the authentication and on the flyers’ images which caused problems because of Heroku and of the path.
+
 
 ***
